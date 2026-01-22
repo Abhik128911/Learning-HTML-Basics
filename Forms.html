@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms in HTML</title>
+</head>
+<body>
+    <table border="black">
+        <caption><b>Enter your details</b></caption>
+        <tr>
+            <th>
+                <form action="/server">
+                    <div>
+                        <label for="username">Username : </label>
+                        <input type="text" placeholder="enter username" id="username">
+                    </div>
+                    <div>
+                        <label for="password">Password : </label>
+                        <input type="password" id="password" placeholder="enter password">
+                    </div>
+                    <div>
+                        <label for="age">Age : </label>
+                        <input type="number" id="age" placeholder="enter age"/>
+                        <div>
+                        <input type="checkbox" id="age" name="age" />
+                        <label for="age">I am  18+</label>
+                    </div>
+                        <button type="submit">Submit</button>
+                    </div>
+                </form>
+            </th>           
+        </tr>
+    </table>
+</body>
+</html>

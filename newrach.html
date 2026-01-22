@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Downloader</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>YouTube Video Downloader</h1>
+
+        <div class="download-options">
+            <h2>Select Download Option</h2>
+
+            <!-- Download Video Section -->
+            <div class="option">
+                <h3>Download Video</h3>
+                <input type="url" id="video-url" placeholder="Enter YouTube video URL" />
+                <button onclick="downloadVideo()">Download Video</button>
+            </div>
+
+            <!-- Download Playlist Section -->
+            <div class="option">
+                <h3>Download Playlist</h3>
+                <input type="url" id="playlist-url" placeholder="Enter YouTube playlist URL" />
+                <button onclick="downloadPlaylist()">Download Playlist</button>
+            </div>
+
+            <!-- Search Input Section -->
+            <div class="option">
+                <h3>Search for Videos</h3>
+                <input type="text" id="search-query" placeholder="Search YouTube" />
+                <button onclick="searchYouTube()">Search</button>
+            </div>
+        </div>
+
+        <div id="results">
+            <!-- Search results will appear here -->
+        </div>
+    </div>
+
+    <footer>
+        <p>Note: This tool is for educational purposes. Please ensure you comply with YouTube's terms of service when using this tool.</p>
+    </footer>
+</body>
+</html>
